@@ -1,26 +1,27 @@
-## Active Projects
+# Justin Scofield · scawful
 
-### [Oracle of Secrets](https://github.com/scawful/oracle-of-secrets)
-A total conversion of *The Legend of Zelda: A Link to the Past* written in 65816 ASM. Features significant engine expansions, a custom entity system, and entirely new game mechanics built from the ground up.
+I make Zelda hacks and the tools to build them. At Google, I work on agentic evals. I also build open-source tools for AI agents.
 
-### [yaze](https://github.com/scawful/yaze)
-Native C++/ImGui editor and debugger for Zelda 3. Integrates `z3dk` and `mesen` components into a unified dev workflow. Runs natively on desktop or in the browser via Emscripten.
-[**Try the Web Client**](https://yaze.halext.org)
+## Oracle of Secrets
 
-### [Z3DK (Zelda 3 Development Kit)](https://github.com/scawful/z3dk)
-A modern toolchain fork of the **Asar** assembler. Adds a Language Server (LSP), JSON diagnostics, and `z3disasm` for structured disassembly. Serves as the compiler backend for `yaze` and modern IDE extensions.
+A full-length SNES adventure built on *The Legend of Zelda: A Link to the Past*. Explore Kalyxo, sail the Lyra Sea, and use transformation masks to find your way through new dungeons. Under the hood, it’s a 65816 ASM project with its own bosses, items, music, and engine extensions.
 
-### [Mesen2-OoS](https://github.com/scawful/mesen2-oos)
-A specialized Mesen2 fork focused on instrumentation and automation. Features a Socket API for Python/Node.js control and headless support for CI/agent testing. Includes custom debug views for inspecting OoS engine state.
+I’m getting **Oracle of Secrets 1.0** ready. You can play the beta now, and the 1.0 patch will be free when it ships.
 
-### [Agentic File System (AFS)](https://github.com/scawful/afs)
-An experimental orchestration layer for managing multi-agent swarms and context loops directly within the filesystem. Treats documentation, tools, and memory as mountable context nodes for AI agents to "live" in the repo.
+[Play the beta](https://alttphacking.net/oracle/) · [Project and footage](https://halext.org/labs/Oracle/) · [Source](https://github.com/scawful/Oracle-of-Secrets)
 
----
+## Yaze
 
-## Professional
-I work on **[Customer Experience Insights](https://docs.cloud.google.com/contact-center/insights/docs)** at Google. This account is used for both professional contributions (e.g., Terraform) and personal projects.
+A native C++/ImGui editor and debugger for *A Link to the Past*. Edit maps, rooms, graphics, and dialogue, then test changes in the built-in emulator. Use `z3ed` for scripted edits.
 
-*Disclaimer: All personal code and hobby projects are my own and do not reflect the views of Google.*
+[Download v0.9.0 for Windows, macOS, or Linux](https://github.com/scawful/yaze/releases/tag/v0.9.0) · [Try the web editor](https://yaze.halext.org/) · [Source](https://github.com/scawful/yaze)
 
-[scawful.com](https://scawful.com) | [halext.org](https://halext.org) | [alttphacking.net](https://alttphacking.net)
+## Other tools
+
+- [**Z3DK**](https://github.com/scawful/z3dk): The Asar-based Zelda 3 toolchain behind Yaze, with a language server, JSON diagnostics, and structured disassembly.
+- [**Mesen2-OOS**](https://github.com/scawful/mesen2-oos): A Mesen2 fork with Oracle-specific debug views, a socket API, and headless testing.
+- [**Agentic File System (AFS)**](https://github.com/scawful/afs): Open-source tooling for giving AI agents access to project context, tools, and memory through the filesystem.
+
+This account includes professional and personal work. My personal projects do not represent Google.
+
+[scawful.com](https://scawful.com) · [halext.org](https://halext.org) · [alttphacking.net](https://alttphacking.net)
